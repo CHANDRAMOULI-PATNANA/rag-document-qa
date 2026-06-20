@@ -1,0 +1,89 @@
+Climate Change: Science, Impacts, and Solutions
+
+Understanding Climate Change
+
+Climate change refers to long-term shifts in global temperatures and weather patterns. While some climate change is natural, scientific evidence shows that since the mid-20th century, human activities have been the primary driver. The Intergovernmental Panel on Climate Change (IPCC) states that it is "unequivocal that human influence has warmed the atmosphere, ocean, and land."
+
+The Greenhouse Effect and Global Warming
+
+The greenhouse effect is a natural process that warms the Earth's surface. Greenhouse gases (GHGs) in the atmosphere — including carbon dioxide (CO2), methane (CH4), nitrous oxide (N2O), and water vapor — absorb and re-emit infrared radiation from the Sun, trapping heat. The enhanced greenhouse effect occurs when human activities increase GHG concentrations, causing more heat to be trapped.
+
+Primary Greenhouse Gases
+- Carbon Dioxide (CO2): Released by burning fossil fuels, deforestation, and industrial processes. Concentrations have risen from 280 ppm (pre-industrial) to over 420 ppm today — the highest in 3 million years.
+- Methane (CH4): Emitted from livestock, rice paddies, landfills, and natural gas extraction. It is 80 times more potent than CO2 over 20 years.
+- Nitrous Oxide (N2O): Released from agricultural soils, fertilizers, and burning fossil fuels.
+- Fluorinated Gases: Industrial gases with very high warming potentials.
+
+Causes of Climate Change
+
+Fossil Fuels
+Burning coal, oil, and natural gas for energy is the largest source of global greenhouse gas emissions, accounting for around 75% of total emissions. The energy sector, transportation, and industry are the primary contributors.
+
+Deforestation
+Forests act as carbon sinks, absorbing CO2. When forests are cleared for agriculture or urban development, stored carbon is released. Deforestation accounts for approximately 10% of global emissions.
+
+Agriculture
+Agricultural practices contribute through methane from livestock digestion, nitrous oxide from fertilizers, and land use change. Agriculture accounts for about 18-20% of global GHG emissions.
+
+Industrial Processes
+Manufacturing of cement, steel, and chemicals releases CO2 and other GHGs. Industrial processes contribute approximately 5% of global emissions.
+
+Observed Impacts
+
+Temperature Rise
+Global average surface temperature has increased by approximately 1.1°C above pre-industrial levels (1850-1900). The last decade (2011-2020) was the warmest on record. Warming is not uniform — the Arctic is warming 2-3 times faster than the global average.
+
+Sea Level Rise
+Global sea levels have risen by about 20 cm since 1900, with the rate accelerating. Thermal expansion of oceans and melting of ice sheets and glaciers contribute to sea level rise. By 2100, sea levels could rise by 0.3-1 meter or more under high-emission scenarios.
+
+Extreme Weather Events
+Climate change increases the frequency and intensity of:
+- Heatwaves: More frequent, longer, and more intense
+- Heavy precipitation: Increased risk of flooding
+- Droughts: Prolonged droughts in already-dry regions
+- Tropical cyclones: More intense, though potentially fewer in number
+- Wildfires: Larger and more frequent due to drier conditions
+
+Ecosystem Impacts
+- Coral Bleaching: Ocean warming and acidification threaten coral reefs
+- Species Migration: Many species are shifting their ranges poleward or to higher elevations
+- Phenological Changes: Timing of seasons and biological events is shifting
+- Biodiversity Loss: Climate change is accelerating the extinction crisis
+
+Human Impacts
+- Food Security: Changes in precipitation and temperature affect crop yields
+- Water Scarcity: Altered precipitation patterns affect freshwater availability
+- Health: Increased heat-related illness, spread of vector-borne diseases
+- Displacement: Rising seas and extreme events could displace hundreds of millions
+
+Mitigation Strategies
+
+Renewable Energy Transition
+Replacing fossil fuels with solar, wind, hydroelectric, and other renewable sources is critical. Solar and wind energy costs have fallen dramatically — over 90% in the last decade — making the energy transition economically viable.
+
+Energy Efficiency
+Improving efficiency in buildings, transportation, and industry can significantly reduce emissions without compromising economic output.
+
+Carbon Capture and Storage (CCS)
+Technologies to capture CO2 from industrial sources and store it underground. Nature-based solutions like reforestation and soil carbon sequestration also capture carbon.
+
+Electrification
+Electrifying transportation (electric vehicles) and heating (heat pumps) combined with clean electricity grids can dramatically cut emissions.
+
+Dietary Changes
+Reducing consumption of animal products, particularly beef, can significantly reduce agricultural emissions.
+
+International Agreements
+The Paris Agreement (2015) commits nations to limiting warming to well below 2°C above pre-industrial levels, with efforts to limit to 1.5°C. Countries submit Nationally Determined Contributions (NDCs) outlining their climate actions.
+
+Adaptation Strategies
+
+Alongside mitigation, adaptation is necessary to cope with unavoidable climate change:
+- Coastal Protection: Sea walls, managed retreat, nature-based solutions
+- Agricultural Adaptation: Drought-resistant crops, changed planting seasons
+- Urban Planning: Heat-resistant cities, green infrastructure
+- Disaster Preparedness: Early warning systems, emergency response capacity
+
+The Way Forward
+
+Addressing climate change requires rapid, far-reaching transitions in energy, land use, transportation, and industry. The IPCC states that limiting warming to 1.5°C requires reducing global CO2 emissions by 45% by 2030 and reaching net zero around 2050. This is technically feasible but requires unprecedented international cooperation and societal transformation.

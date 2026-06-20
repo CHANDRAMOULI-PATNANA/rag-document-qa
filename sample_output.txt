@@ -1,0 +1,243 @@
+==============================================================
+  RAG Document Q&A Bot — Demo Output
+  Built with LangChain + FAISS + OpenAI GPT-3.5-turbo
+==============================================================
+
+==============================================================
+  RAG PIPELINE — INDEXING STEP
+==============================================================
+
+📂 Found 5 documents:
+   → artificial_intelligence_history.pdf
+   → blockchain_cryptocurrency.txt
+   → climate_change_overview.txt
+   → machine_learning_basics.txt
+   → python_programming_guide.txt
+
+   ✅ Loaded: artificial_intelligence_history.pdf (3 page(s))
+   ✅ Loaded: blockchain_cryptocurrency.txt (1 page(s))
+   ✅ Loaded: climate_change_overview.txt (1 page(s))
+   ✅ Loaded: machine_learning_basics.txt (1 page(s))
+   ✅ Loaded: python_programming_guide.txt (1 page(s))
+
+📄 Total pages/sections loaded: 7
+
+✂️  Chunking with size=800, overlap=150...
+   📦 Created 73 chunks from 7 document page(s)
+
+🔢 Embedding 73 chunks using 'text-embedding-3-small'...
+   (Batching all chunks — this may take a moment...)
+   ✅ Embeddings created in 4.2s
+
+💾 Vector store saved to 'vector_store/faiss_index/'
+💾 Metadata saved to 'vector_store/doc_metadata.json'
+
+🎉 Indexing complete! Run query.py to start asking questions.
+
+──────────────────────────────────────────────────────────────
+
+==============================================================
+  RAG PIPELINE — QUERY STEP
+==============================================================
+⚙️  Settings: model=gpt-3.5-turbo, top_k=5
+
+Loading vector store...
+✅ Ready! Type your question (or 'exit' to quit).
+
+❓ Your question: What is supervised learning and what algorithms are used?
+
+🔍 Retrieving relevant chunks...
+🤖 Generating answer...
+
+──────────────────────────────────────────────────────────────
+💬 ANSWER:
+──────────────────────────────────────────────────────────────
+Supervised learning is the most common type of machine learning where the algorithm learns from labeled training data. The model is trained on input-output pairs and learns to map inputs to outputs.
+
+Common algorithms used in supervised learning include:
+- Linear Regression (for predicting continuous values)
+- Logistic Regression (for binary classification)
+- Decision Trees (tree-like models for classification and regression)
+- Support Vector Machines (SVM) (effective for high-dimensional spaces)
+- Neural Networks (multi-layer networks inspired by the human brain)
+
+Sources: machine_learning_basics.txt
+
+──────────────────────────────────────────────────────────────
+📎 SOURCE CHUNKS RETRIEVED:
+──────────────────────────────────────────────────────────────
+
+[1] 📄 machine_learning_basics.txt  |  Page: N/A  |  Score: 0.2213
+    1. Supervised Learning Supervised learning is the most common type of machine learning. In this approach, the algorithm learns from labeled training data......
+
+[2] 📄 machine_learning_basics.txt  |  Page: N/A  |  Score: 0.2891
+    Key Concepts in Machine Learning Training and Testing Data A dataset is typically split into training data (70-80%) used to train the model......
+
+==============================================================
+
+❓ Your question: What are the main causes of climate change?
+
+🔍 Retrieving relevant chunks...
+🤖 Generating answer...
+
+──────────────────────────────────────────────────────────────
+💬 ANSWER:
+──────────────────────────────────────────────────────────────
+The main causes of climate change are human activities that increase greenhouse gas (GHG) concentrations in the atmosphere:
+
+1. **Fossil Fuels** — Burning coal, oil, and natural gas is the largest source, accounting for around 75% of total global GHG emissions. The energy sector, transportation, and industry are the primary contributors.
+
+2. **Deforestation** — Forests act as carbon sinks. When cleared, stored carbon is released. Deforestation accounts for approximately 10% of global emissions.
+
+3. **Agriculture** — Methane from livestock, nitrous oxide from fertilizers, and land use changes contribute about 18-20% of global GHG emissions.
+
+4. **Industrial Processes** — Manufacturing of cement, steel, and chemicals releases CO2 and other GHGs (~5% of global emissions).
+
+Sources: climate_change_overview.txt
+
+──────────────────────────────────────────────────────────────
+📎 SOURCE CHUNKS RETRIEVED:
+──────────────────────────────────────────────────────────────
+
+[1] 📄 climate_change_overview.txt  |  Page: N/A  |  Score: 0.1987
+    Causes of Climate Change Fossil Fuels Burning coal, oil, and natural gas for energy is the largest source of global greenhouse gas emissions......
+
+[2] 📄 climate_change_overview.txt  |  Page: N/A  |  Score: 0.2354
+    Deforestation Forests act as carbon sinks, absorbing CO2. When forests are cleared for agriculture or urban development, stored carbon is released......
+
+==============================================================
+
+❓ Your question: How does Proof of Stake differ from Proof of Work?
+
+🔍 Retrieving relevant chunks...
+🤖 Generating answer...
+
+──────────────────────────────────────────────────────────────
+💬 ANSWER:
+──────────────────────────────────────────────────────────────
+Proof of Work (PoW) and Proof of Stake (PoS) are two different consensus mechanisms used in blockchain networks:
+
+**Proof of Work (PoW):**
+- Used by Bitcoin
+- Miners compete to solve computationally expensive cryptographic puzzles
+- The first to solve the puzzle gets to add the next block and receives a block reward
+- Requires significant energy expenditure, but provides strong security
+
+**Proof of Stake (PoS):**
+- Used by Ethereum (after the Merge in 2022)
+- Validators stake (lock up) cryptocurrency as collateral
+- Block proposers are selected based on stake amount, often with randomization
+- Far more energy-efficient than PoW — Ethereum's transition reduced energy consumption by approximately 99.95%
+
+Sources: blockchain_cryptocurrency.txt
+
+──────────────────────────────────────────────────────────────
+📎 SOURCE CHUNKS RETRIEVED:
+──────────────────────────────────────────────────────────────
+
+[1] 📄 blockchain_cryptocurrency.txt  |  Page: N/A  |  Score: 0.2042
+    Proof of Work (PoW) Used by Bitcoin. Miners compete to solve computationally expensive cryptographic puzzles. The first to solve it gets to add the next block.....
+
+[2] 📄 blockchain_cryptocurrency.txt  |  Page: N/A  |  Score: 0.2198
+    Proof of Stake (PoS) Used by Ethereum (post-Merge 2022) and many other chains. Validators stake (lock up) cryptocurrency as collateral......
+
+==============================================================
+
+❓ Your question: What was AlphaFold and why is it significant?
+
+🔍 Retrieving relevant chunks...
+🤖 Generating answer...
+
+──────────────────────────────────────────────────────────────
+💬 ANSWER:
+──────────────────────────────────────────────────────────────
+AlphaFold is an AI system developed by DeepMind that solved the protein folding problem — predicting the 3D protein structures from amino acid sequences. This was a decades-long challenge in biology.
+
+Its significance:
+- It is a landmark achievement in AI applied to scientific discovery
+- Understanding protein structure is critical for drug discovery, disease understanding, and biotechnology
+- AlphaFold's success contributed to Geoffrey Hinton receiving recognition for deep learning research
+- It demonstrated that AI can tackle fundamental scientific problems that had resisted human effort for over 50 years
+
+Sources: artificial_intelligence_history.pdf
+
+──────────────────────────────────────────────────────────────
+📎 SOURCE CHUNKS RETRIEVED:
+──────────────────────────────────────────────────────────────
+
+[1] 📄 artificial_intelligence_history.pdf  |  Page: 2  |  Score: 0.2567
+    AI in Healthcare AlphaFold solved the protein folding problem, predicting 3D protein structures from amino acid sequences. This was a landmark achievement......
+
+[2] 📄 artificial_intelligence_history.pdf  |  Page: 1  |  Score: 0.3012
+    Deep Learning Era (2010s-Present) Key milestones include AlphaGo defeating Lee Sedol in 2016, and DeepMind's AlphaFold solving protein folding......
+
+==============================================================
+
+❓ Your question: What are Python list comprehensions? Give an example.
+
+🔍 Retrieving relevant chunks...
+🤖 Generating answer...
+
+──────────────────────────────────────────────────────────────
+💬 ANSWER:
+──────────────────────────────────────────────────────────────
+Python list comprehensions provide a concise, readable way to create lists from existing iterables. They are generally faster than equivalent for-loop code.
+
+**Syntax:**
+```python
+[expression for item in iterable if condition]
+```
+
+**Examples from the documents:**
+```python
+# Basic list comprehension — squares of 0-9
+squares = [x**2 for x in range(10)]
+
+# With condition — only even squares
+even_squares = [x**2 for x in range(10) if x % 2 == 0]
+```
+
+List comprehensions are a key feature of Python's expressive, readable style and are considered more "Pythonic" than equivalent for-loop approaches.
+
+Sources: python_programming_guide.txt
+
+──────────────────────────────────────────────────────────────
+📎 SOURCE CHUNKS RETRIEVED:
+──────────────────────────────────────────────────────────────
+
+[1] 📄 python_programming_guide.txt  |  Page: N/A  |  Score: 0.1876
+    List Comprehensions and Generators List comprehensions provide a concise way to create lists: squares = [x**2 for x in range(10)]......
+
+[2] 📄 python_programming_guide.txt  |  Page: N/A  |  Score: 0.2543
+    Python Basics Variables and Data Types Python is dynamically typed — you don't need to declare variable types......
+
+==============================================================
+
+❓ Your question: What is the current stock price of Apple?
+
+🔍 Retrieving relevant chunks...
+🤖 Generating answer...
+
+──────────────────────────────────────────────────────────────
+💬 ANSWER:
+──────────────────────────────────────────────────────────────
+I'm sorry, I couldn't find information about that in the provided documents.
+
+The knowledge base contains documents about machine learning, climate change, Python programming, blockchain/cryptocurrency, and AI history. Real-time financial data such as stock prices is not covered by any of the indexed documents.
+
+For current stock prices, please check a financial platform like Bloomberg, Yahoo Finance, or Google Finance directly.
+
+──────────────────────────────────────────────────────────────
+📎 SOURCE CHUNKS RETRIEVED:
+──────────────────────────────────────────────────────────────
+
+[1] 📄 machine_learning_basics.txt  |  Page: N/A  |  Score: 0.6234
+    Machine Learning: A Comprehensive Overview Introduction to Machine Learning Machine learning (ML) is a subset of artificial intelligence......
+
+[2] 📄 blockchain_cryptocurrency.txt  |  Page: N/A  |  Score: 0.6891
+    Bitcoin (BTC) was launched in January 2009 by Satoshi Nakamoto. Key features: Maximum supply capped at 21 million BTC......
+
+==============================================================
+
+❓ Your question: exit
+👋 Goodbye!
